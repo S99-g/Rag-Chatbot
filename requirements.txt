@@ -1,0 +1,38 @@
+# Core FastAPI dependencies
+fastapi==0.111.0
+uvicorn==0.29.0
+pydantic>=2.8.2
+
+# Vector Store and Embeddings
+chromadb==0.5.0
+sentence-transformers==2.7.0
+
+# PDF Processing and OCR
+PyMuPDF==1.23.14
+pytesseract==0.3.10
+pdf2image==1.17.0
+pdfplumber==0.11.4
+Pillow==10.4.0
+
+# LLM API clients
+openai==1.35.0
+anthropic==0.34.0
+google-generativeai==0.8.3
+cohere==5.11.0
+
+# Text Processing
+langchain==0.3.0
+langchain-text-splitters==0.3.0
+langchain-core==0.3.0
+
+# Authentication and Database
+sqlmodel>=0.0.16
+passlib[bcrypt]
+pyjwt
+alembic
+
+# Utilities
+python-dotenv==1.0.1
+requests==2.32.5
+pandas==2.2.0
+numpy==1.26.4
